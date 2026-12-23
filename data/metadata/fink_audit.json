@@ -1,0 +1,106 @@
+{
+  "schema_top_keys": [
+    "Fink on-the-fly added values (v:)",
+    "Fink science module outputs (d:)",
+    "ZTF original cutouts (b:)",
+    "ZTF original fields (i:)"
+  ],
+  "class_probe_results": {
+    "SN candidate": 5,
+    "RRLyr": 5,
+    "AGN": 5,
+    "CV*": 0,
+    "CataclysmicV*": 0,
+    "Nova": 5
+  },
+  "sampled_objects": [
+    {
+      "objectId": "ZTF26acbepnu",
+      "target_group": "Supernovae",
+      "fink_query_class": "SN candidate"
+    },
+    {
+      "objectId": "ZTF26acesgho",
+      "target_group": "Supernovae",
+      "fink_query_class": "SN candidate"
+    },
+    {
+      "objectId": "ZTF17aabohup",
+      "target_group": "Variable Stars",
+      "fink_query_class": "RRLyr"
+    },
+    {
+      "objectId": "ZTF17aacqrnd",
+      "target_group": "Variable Stars",
+      "fink_query_class": "RRLyr"
+    },
+    {
+      "objectId": "ZTF19aawtgfv",
+      "target_group": "AGN",
+      "fink_query_class": "AGN"
+    },
+    {
+      "objectId": "ZTF19abeggnc",
+      "target_group": "AGN",
+      "fink_query_class": "AGN"
+    },
+    {
+      "objectId": "ZTF18abuspsx",
+      "target_group": "CVs",
+      "fink_query_class": "Nova"
+    },
+    {
+      "objectId": "ZTF18aawacbg",
+      "target_group": "CVs",
+      "fink_query_class": "Nova"
+    }
+  ],
+  "total_observations_fetched": 5448,
+  "unique_objects_fetched": 8,
+  "observations_per_object": {
+    "ZTF26acbepnu": 52,
+    "ZTF26acesgho": 39,
+    "ZTF17aacqrnd": 919,
+    "ZTF17aabohup": 347,
+    "ZTF19aawtgfv": 1340,
+    "ZTF19abeggnc": 420,
+    "ZTF18aawacbg": 1541,
+    "ZTF18abuspsx": 790
+  },
+  "fid_distribution": {
+    "2": 3062,
+    "1": 2386
+  },
+  "v_classification_distribution": {
+    "SN candidate": 62,
+    "Unknown": 1668,
+    "Ambiguous": 22,
+    "Early SN Ia candidate": 1,
+    "AGN": 250,
+    "RRLyrae": 332,
+    "Nova": 2262,
+    "RRLyr": 840,
+    "LPV*": 1,
+    "LP*_Candidate": 1,
+    "Star": 8,
+    "Blue": 1
+  },
+  "magpsf_non_null": 5448,
+  "sigmapsf_non_null": 5448,
+  "present_key_fields": {
+    "i:objectId": 5448,
+    "i:jd": 5448,
+    "i:magpsf": 5448,
+    "i:sigmapsf": 5448,
+    "i:fid": 5448,
+    "i:ra": 5448,
+    "i:dec": 5448,
+    "i:rb": 5448,
+    "i:drb": 5448,
+    "i:isdiffpos": 5448,
+    "i:nbad": 5448,
+    "v:classification": 5448,
+    "d:cdsxmatch": 5448
+  },
+  "total_distinct_fields_observed": 172
+}

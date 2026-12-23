@@ -1,0 +1,33 @@
+random_seed: 42
+
+classifiers:
+  random_forest:
+    n_estimators: 200
+    max_depth: 12
+    min_samples_leaf: 3
+    class_weight: "balanced"
+    n_jobs: -1
+    random_state: 42
+
+  xgboost:
+    n_estimators: 200
+    max_depth: 5
+    learning_rate: 0.08
+    subsample: 0.85
+    colsample_bytree: 0.85
+    eval_metric: "mlogloss"
+    n_jobs: -1
+    random_state: 42
+
+anomaly_detectors:
+  isolation_forest:
+    n_estimators: 200
+    contamination: "auto"
+    max_samples: "auto"
+    n_jobs: -1
+    random_state: 42
+
+  one_class_svm:
+    kernel: "rbf"
+    gamma: "scale"
+    nu: 0.1

@@ -1,0 +1,17 @@
+{
+  "target_per_class": 150,
+  "fetched_objects_per_class": {
+    "Supernovae": 150,
+    "Variable Stars": 150,
+    "AGN": 150,
+    "CVs": 85
+  },
+  "total_objects": 527,
+  "total_observations": 134828,
+  "quality_tier_counts": {
+    "Insufficient": 186,
+    "Limited": 182,
+    "Suitable": 145,
+    "Invalid": 14
+  }
+}

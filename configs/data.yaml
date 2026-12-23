@@ -1,0 +1,75 @@
+api:
+  base_url: "https://api.ztf.fink-portal.org"
+  schema_endpoint: "/api/v1/schema"
+  objects_endpoint: "/api/v1/objects"
+  latests_endpoint: "/api/v1/latests"
+  timeout_seconds: 30
+  max_retries: 4
+  backoff_factor: 1.5
+  rate_limit_delay: 0.25
+
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  metadata_dir: "data/metadata"
+  reports_dir: "reports"
+  plots_dir: "reports/plots"
+
+ztf:
+  bands:
+    1: "g"
+    2: "r"
+  band_ids:
+    g: 1
+    r: 2
+
+pilot:
+  audit_sample_size: 8
+  target_total_objects: 600
+  per_class_target: 150
+  random_seed: 42
+  target_classes:
+    Supernovae:
+      fink_classes:
+        - "SN candidate"
+        - "SN Ia"
+        - "SN II"
+        - "SN Ibc"
+    "Variable Stars":
+      fink_classes:
+        - "RRLyr"
+        - "EB*"
+        - "PulsV*"
+        - "Mira"
+        - "LPV*"
+    AGN:
+      fink_classes:
+        - "AGN"
+        - "QSO"
+        - "Seyfert_1"
+        - "Seyfert_2"
+        - "Blazar"
+    CVs:
+      fink_classes:
+        - "CV*"
+        - "CataclysmicV*"
+        - "Nova"
+
+quality_control:
+  suitable:
+    min_total_obs: 20
+    min_obs_per_band: 5
+    min_baseline_days: 15.0
+    max_median_cadence_days: 15.0
+    min_bands_covered: 2
+  limited:
+    min_total_obs: 8
+    min_obs_per_band: 2
+    min_baseline_days: 3.0
+    min_bands_covered: 1
+  insufficient:
+    min_total_obs: 2
+  max_magerr_threshold: 1.0
+  min_valid_mag: 5.0
+  max_valid_mag: 25.0

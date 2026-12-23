@@ -1,0 +1,25 @@
+random_seed: 42
+
+evaluation:
+  loco_classes:
+    - "Supernovae"
+    - "Variable Stars"
+    - "AGN"
+    - "CVs"
+  top_k_values:
+    - 10
+    - 25
+    - 50
+    - 100
+  test_size_supervised: 0.2
+
+ranking:
+  weights:
+    anomaly: 0.40      # w_a
+    uncertainty: 0.25  # w_u
+    novelty: 0.20      # w_n
+    quality: 0.15      # w_q
+  allowed_quality_tiers:
+    - "Suitable"
+    - "Limited"
+  top_candidates_report: 25
