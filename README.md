@@ -23,6 +23,23 @@ Uncertainty-aware anomaly detection and candidate prioritisation for **Zwicky Tr
   - Spearman rank correlation vs anomaly-only: **0.7964** (top-25 overlap: **14 / 25**; top-25 mean quality **0.9311** vs **0.9222** anomaly-only).
 - **Tests**: `pytest -v` passes **5 / 5** unit tests covering schema mapping, no zero-imputation, `(objectId, mjd, fid)` deduplication, 4-tier quality control, zero `objectId` leakage across splits, and normalized entropy.
 
+## Part 2 Results Summary (Kaggle GPU)
+
+- **Dataset Scale-Up**:
+  - Fetched **1,839 objects** (**385,773 observations**) → **1,069 eligible** objects after quality gating (`Variable Stars`: **534**, `AGN`: **272**, `Supernovae`: **221**, `CVs`: **42**).
+- **4-Fold Leave-One-Class-Out (LOCO) AUROC Comparison** ([`reports/sequence_loco_results.json`](reports/sequence_loco_results.json)):
+  - **AGN**: Isolation Forest **0.746** | GRU Recon **0.3582** | GRU EmbDist **0.5834** | P@25 (recon) **0.04**
+  - **CVs**: Isolation Forest **0.702** | GRU Recon **0.8053** | GRU EmbDist **0.5982** | P@25 (recon) **0.52**
+  - **Supernovae**: Isolation Forest **0.963** | GRU Recon **0.4399** | GRU EmbDist **0.1688** | P@25 (recon) **0.32**
+  - **Variable Stars**: Isolation Forest **0.898** | GRU Recon **0.8218** | GRU EmbDist **0.7326** | P@25 (recon) **0.52**
+- **Isolation Forest Robustness Under Synthetic Degradation** (Mean LOCO AUROC, [`reports/robustness_results.json`](reports/robustness_results.json)):
+  - `clean`: **0.8272**
+  - `drop_r_band_features`: **0.8264**
+  - `random_missing_20pct`: **0.8060**
+  - `gaussian_noise_0.2sd`: **0.8024**
+- **Key Takeaway**: Sequence modeling and tabular features are genuinely complementary — the GRU autoencoder outperforms Isolation Forest on **CVs** by **+0.103 AUROC** (0.8053 vs. 0.702), while tabular Isolation Forest dominates **Supernovae** (0.963) and **AGN** (0.746).
+- **Known Limitation & Next Improvement**: One-sided autoencoder reconstruction error exhibits score inversion on smoother or shorter-baseline classes (AGN, Supernovae); future work should evaluate two-sided deviation scoring or latent Mahalanobis distance.
+
 ## Project Structure
 
 ```text

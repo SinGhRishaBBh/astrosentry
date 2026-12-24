@@ -1,0 +1,38 @@
+{
+  "clean": {
+    "mean_auroc": 0.8272273038854738,
+    "per_class": {
+      "AGN": 0.745834563436416,
+      "CVs": 0.701882505679974,
+      "Supernovae": 0.9632993255357296,
+      "Variable Stars": 0.8978928208897756
+    }
+  },
+  "gaussian_noise_0.2sd": {
+    "mean_auroc": 0.8023835318208942,
+    "per_class": {
+      "AGN": 0.7026394936895712,
+      "CVs": 0.6697500811424862,
+      "Supernovae": 0.9566027063946043,
+      "Variable Stars": 0.8805418460569148
+    }
+  },
+  "random_missing_20pct": {
+    "mean_auroc": 0.806047499977607,
+    "per_class": {
+      "AGN": 0.6894789283341944,
+      "CVs": 0.6899429684239812,
+      "Supernovae": 0.9612930077691453,
+      "Variable Stars": 0.8834750953831075
+    }
+  },
+  "drop_r_band_features": {
+    "mean_auroc": 0.8263514644410017,
+    "per_class": {
+      "AGN": 0.7554109159347553,
+      "CVs": 0.6865813511383132,
+      "Supernovae": 0.964750704345599,
+      "Variable Stars": 0.8986628863453393
+    }
+  }
+}

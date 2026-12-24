@@ -1,0 +1,42 @@
+{
+  "AGN": {
+    "n_held_out": 272,
+    "n_total": 1069,
+    "ae_recon_auroc": 0.3582229315816665,
+    "ae_recon_auprc": 0.1880554709336902,
+    "ae_recon_p25": 0.04,
+    "ae_emb_dist_auroc": 0.5834286663222379,
+    "ae_emb_dist_auprc": 0.28266900355841296,
+    "ae_emb_dist_p25": 0.24
+  },
+  "CVs": {
+    "n_held_out": 42,
+    "n_total": 1069,
+    "ae_recon_auroc": 0.8053275838085965,
+    "ae_recon_auprc": 0.309348385145115,
+    "ae_recon_p25": 0.52,
+    "ae_emb_dist_auroc": 0.5981824083089906,
+    "ae_emb_dist_auprc": 0.05614973246697223,
+    "ae_emb_dist_p25": 0.08
+  },
+  "Supernovae": {
+    "n_held_out": 221,
+    "n_total": 1069,
+    "ae_recon_auroc": 0.43993852983864085,
+    "ae_recon_auprc": 0.19504383752403232,
+    "ae_recon_p25": 0.32,
+    "ae_emb_dist_auroc": 0.16876547425936994,
+    "ae_emb_dist_auprc": 0.12448092117026638,
+    "ae_emb_dist_p25": 0.0
+  },
+  "Variable Stars": {
+    "n_held_out": 534,
+    "n_total": 1069,
+    "ae_recon_auroc": 0.8217858517974027,
+    "ae_recon_auprc": 0.7271523005765532,
+    "ae_recon_p25": 0.52,
+    "ae_emb_dist_auroc": 0.7326122720431238,
+    "ae_emb_dist_auprc": 0.7219513114384075,
+    "ae_emb_dist_p25": 0.84
+  }
+}
